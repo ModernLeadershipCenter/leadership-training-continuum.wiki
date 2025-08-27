@@ -1,2 +1,8 @@
-# **Modern Leadership Center** - Get the leadership skills and soft skills you need to be an effective leader and have stronger relationships
+# **Modern Leadership Center**
+_Get the leadership skills and soft skills you need to be an effective leader and have stronger relationships_
 **About Us** (https://workermotivation.com/about/)
+**Contact Us**  (https://workermotivation.com/contact/)
+**Info about my Leadership Development Course** (https://workermotivation.com/leadership-and-management-training/) 
+Its leadership and management skills training for executives, managers, business owners, and anyone who wants effective leadership skills and soft skills
+**Info about my Employee Development Plan Course** (https://workermotivation.com/employee-development-plan/) 
+Its job skills and soft skills development for use by Department Managers an Business Owners up to 30 employees.
