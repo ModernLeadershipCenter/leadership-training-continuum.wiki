@@ -1,6 +1,8 @@
 # **Modern Leadership Center**
 
-_Based around the Leadership Training and Development Continuum. To develop the leadership skills and soft skills you need to be an effective leader and have stronger relationships_
+_Based around the Leadership Training and Development Continuum, explained here:_
+(https://workermotivation.com/leadership-training-and-development/). 
+_The goal is to expand the development the leadership skills and soft skills you need to be an effective leader and have stronger relationships_
 
 **About Us** (https://workermotivation.com/about/)
 
