@@ -1,6 +1,6 @@
 # **Modern Leadership Center**
 
-_Get the leadership skills and soft skills you need to be an effective leader and have stronger relationships_
+_Based around the Leadership Training and Development Continuum. To develop the leadership skills and soft skills you need to be an effective leader and have stronger relationships_
 
 **About Us** (https://workermotivation.com/about/)
 
